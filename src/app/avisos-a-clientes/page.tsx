@@ -19,7 +19,7 @@ const sections: Section[] = [
   {
     title: "Para qué pide acceso a Google",
     body: [
-      "Solo para enviar esos correos (permiso gmail.send). No puede leer, modificar ni borrar correos.",
+      "Para enviar esos correos (permiso gmail.send) y mostrar desde qué dirección se envían. No puede leer, modificar ni borrar correos.",
     ],
   },
 ];

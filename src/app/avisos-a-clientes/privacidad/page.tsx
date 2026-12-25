@@ -18,7 +18,7 @@ const sections: Section[] = [
   {
     title: "Acceso a la cuenta de Google",
     body: [
-      "La aplicación pide únicamente el permiso gmail.send, para enviar los correos que la usuaria confirma. No puede leer, buscar, modificar ni borrar correos, ni acceder a contactos o archivos.",
+      "La aplicación pide el permiso gmail.send, para enviar los correos que la usuaria confirma, y la dirección de la cuenta (permisos openid y userinfo.email), solo para mostrar en pantalla desde qué cuenta se envía. No puede leer, buscar, modificar ni borrar correos, ni acceder a contactos o archivos.",
     ],
   },
   {
