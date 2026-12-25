@@ -18,7 +18,13 @@ const sections: Section[] = [
   {
     title: "Acceso a la cuenta de Google",
     body: [
-      "La aplicación pide el permiso gmail.send, para enviar los correos que la usuaria confirma, y la dirección de la cuenta (permisos openid y userinfo.email), solo para mostrar en pantalla desde qué cuenta se envía. No puede leer, buscar, modificar ni borrar correos, ni acceder a contactos o archivos.",
+      "La aplicación pide el permiso gmail.send, para enviar los correos que la usuaria confirma, y la dirección de la cuenta (permisos openid y userinfo.email), solo para mostrar en pantalla desde qué cuenta se envía. No puede leer, buscar, modificar ni borrar correos, ni acceder a sus contactos ni a sus archivos.",
+    ],
+  },
+  {
+    title: "Lectura del Excel en Google Drive",
+    body: [
+      "De forma opcional, la aplicación lee el archivo Excel mediante una cuenta de servicio de Google con permiso de solo lectura. Solo accede a los archivos que la usuaria comparte con esa cuenta y no puede modificarlos. Puede dejar de compartirlos en cualquier momento.",
     ],
   },
   {
