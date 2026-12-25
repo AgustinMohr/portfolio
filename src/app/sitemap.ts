@@ -7,5 +7,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     { url: siteUrl, lastModified },
     { url: `${siteUrl}/privacidad`, lastModified },
+    { url: `${siteUrl}/avisos-a-clientes`, lastModified },
+    { url: `${siteUrl}/avisos-a-clientes/privacidad`, lastModified },
+    { url: `${siteUrl}/avisos-a-clientes/condiciones`, lastModified },
   ];
 }

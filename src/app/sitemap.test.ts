@@ -9,6 +9,9 @@ describe("sitemap", () => {
     expect(entries.map((entry) => entry.url)).toEqual([
       siteUrl,
       `${siteUrl}/privacidad`,
+      `${siteUrl}/avisos-a-clientes`,
+      `${siteUrl}/avisos-a-clientes/privacidad`,
+      `${siteUrl}/avisos-a-clientes/condiciones`,
     ]);
     for (const entry of entries) {
       expect(entry.lastModified).toBeInstanceOf(Date);
